@@ -1,0 +1,48 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node modules / dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python environment & cache
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local databases & user uploads
+backend/career_platform.db
+backend/uploads/
+backend/.env
+
+# Large ML models & trained models
+trained_models/
+*.h5
+*.pkl
+*.onnx
+*.pb
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
